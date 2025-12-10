@@ -1,25 +1,38 @@
 # YouCinema
+YouCinema es una aplicación móvil desarrollada en Flutter que permite explorar películas, ver sus calificaciones, reproducir trailers, leer descripciones detalladas y guardar tus películas favoritas. Además, ofrece una sección de actores y actrices donde puedes conocer las películas más importantes en las que han participado.
 
-A new Flutter project.
+📱 Funcionalidades principales
 
-## Getting Started
+✅ Lista de películas actualizadas
+✅ Calificaciones de cada película
+✅ Trailer disponible para cada película
+✅ Descripción completa
+✅ Sistema de favoritos
+✅ Buscador de películas
+✅ Lista de actores y actrices
+✅ Películas más importantes por actor/artista
+✅ Interfaz intuitiva y moderna
 
-This project is a starting point for a Flutter application.
+🔍 Búsqueda de películas
 
-A few resources to get you started if this is your first Flutter project:
+Busca tus películas favoritas fácilmente ingresando el nombre en el buscador integrado. La app mostrará resultados en tiempo real.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+⭐ Favoritos
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Guarda las películas que más te gusten en tu lista personal de favoritos para acceder a ellas rápidamente.
 
+🎭 Actores y Actrices
 
-# Cambiar nombre de la aplicacion
+Explora información de actores y actrices y descubre en qué películas destacadas han participado.
 
-flutter pub run change_app_package_name:main com.mirkosoft.YouCinema
+🛠️ Tecnologías utilizadas
 
-# Para cambiar el icono de la aplicacion 
+Flutter
 
-flutter pub run flutter_launcher_icons
+Dart
+
+APIs de películas
+
+Diseño responsive
+
+Arquitectura modular
